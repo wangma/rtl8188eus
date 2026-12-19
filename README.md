@@ -83,3 +83,9 @@ Alfa Networks - https://www.alfa.com.tw<br>
 aircrack-ng.  - https://www.aircrack-ng.org<br>
 <br>
 And all those who may be using or contributing to it of anykind. Thanks!<br>
+
+## 硬件与支持
+
+本驱动在 Orange Pi 5 系列开发板上测试通过。如需同款无线网卡及配套板卡，可在闲鱼搜索店铺名“程序员客栈”。
+
+本项目为独立 fork，与 Orange Pi 官方无关联。
